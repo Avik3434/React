@@ -3,7 +3,7 @@ import { Client, TablesDB, ID, Storage, Query } from 'appwrite'
 
 
 
-export class Service {
+export class AuthService {
     client = new Client()
     tablesDB
     bucket
@@ -157,6 +157,6 @@ export class Service {
     }
 }
 
-const service = new Service()
+const service = new AuthService()
 
 export default service;
